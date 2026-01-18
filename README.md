@@ -2,29 +2,29 @@
 
 Playwright automation test demonstrating end-to-end testing for RAA's car insurance quote flow.
 
-## What's Tested
+### What's Tested
 
 Success scenario of car insurance quote generation flow
 
-## What's NOT Tested
+### What's NOT Tested
 
 The exact price for each plan
 Payment flow
 Cross-browser
 
-## Setup & Installation
+### Setup & Installation
 
-### Prerequisite
+#### Prerequisite
 
 Node.js v24.13.0
 
-### Install Dependencies
+#### Install Dependencies
 
 ```sh
 yarn
 ```
 
-## Run Tests
+### Run Tests
 
 ```sh
 yarn playwright test
